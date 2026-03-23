@@ -1,0 +1,10 @@
+{
+  "artists": [
+    {"name": "周杰伦", "priority": 3},
+    {"name": "陈奕迅", "priority": 2},
+    {"name": "林俊杰", "priority": 2}
+  ],
+  "cities": ["上海", "北京", "广州", "深圳"],
+  "notify": true,
+  "check_interval": 300
+}
