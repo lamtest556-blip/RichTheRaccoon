@@ -1,0 +1,11 @@
+{"ts":"2026-03-18T17:10:00+08:00","action":"add","type":"learning","id":"LRN-20260318-004","summary":"Lam 纠正'不准干活'规则违反"}
+{"ts":"2026-03-18T17:03:00+08:00","action":"add","type":"learning","id":"LRN-20260318-003","summary":"专家进化系统建立 - 为 6 个专家创建 evolution.md"}
+{"ts":"2026-03-18T16:50:00+08:00","action":"add","type":"feature","id":"FEAT-20260318-002","summary":"经验捕获系统简化 - Lam 要求设计能真正用起来的系统"}
+{"ts":"2026-03-18T16:44:00+08:00","action":"add","type":"learning","id":"LRN-20260318-002","summary":"小弟 vs 专家概念理清 - 执行方式 vs 角色定位"}
+{"ts":"2026-03-18T16:00:00+08:00","action":"add","type":"learning","id":"LRN-20260318-001","summary":"记忆保护机制 - 重要对话立即写入文件，避免压缩丢失"}
+{"ts":"2026-03-18T15:15:00+08:00","action":"add","type":"error","id":"ERR-20260318-001","summary":"记忆压缩导致失忆 - 忘记中午的身份讨论"}
+{"ts":"2026-03-21T07:30:00+08:00","action":"add","type":"error","id":"ERR-20260321-001","summary":"ConcertWatch 项目记忆管理失误 - 完成后未归档导致遗忘"}
+{"ts":"2026-03-21T07:45:00+08:00","action":"add","type":"learning","id":"LRN-20260321-001","summary":"AI 早报推送优化 - 精简至 220 字避免 timeout"}
+{"ts": "2026-03-26T20:14:12+08:00", "action": "add", "type": "learning", "id": "LRN-20260326-001", "summary": "摩天轮监控增强 - 添加日期范围检测 + 自动搜索场地信息（DuckDuckGo 零成本）"}
+{"date":"2026-03-27","time":"10:52 AM","type":"error","entry":"错误 #22: 汇报不准时 (10:30 应汇报，10:50 实际，迟到 20 分钟)"}
+{"date":"2026-03-30","time":"14:23 PM","type":"error","entry":"错误 #24: CEO 监控不到位 - InStreet 建仓等待确认 4.5 小时，错过最佳建仓时机"}
